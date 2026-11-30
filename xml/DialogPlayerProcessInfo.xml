@@ -1020,7 +1020,7 @@
 						<height>40</height>
 						<aligny>bottom</aligny>
 						<align>left</align>
-						<label>$INFO[Player.Process(video.width.raw)]x$INFO[Player.Process(video.height.raw)]$INFO[Player.Process(videoscantype)] @ $INFO[Player.Process(videofps)] fps $INFO[VideoPlayer.VideoAspect,[COLOR dimgrey](,:1)[/COLOR]]</label>
+						<label>$INFO[Player.Process(video.width.raw)]x$INFO[Player.Process(video.height.raw)]$INFO[Player.Process(videoscantype)] @ $INFO[Player.Process(videofps)] fps $INFO[VideoPlayer.VideoAspect,[COLOR dimgrey](,:1)[/COLOR]]$INFO[Player.Process(amlogic.superscaler),[COLOR dimgrey] - ,[/COLOR]]</label>
 						<font>font12</font>
 						<shadowcolor>black</shadowcolor>
 					</control>
