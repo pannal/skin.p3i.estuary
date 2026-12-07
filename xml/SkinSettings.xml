@@ -222,6 +222,12 @@
 				<pagecontrol>60</pagecontrol>
 				<ondown>610</ondown>
 				<visible>Container(9000).HasFocus(2)</visible>
+				<control type="radiobutton" id="639">
+					<label>$LOCALIZE[31679]</label>
+					<include>DefaultSettingButton</include>
+					<selected>Skin.HasSetting(home_classic_menu)</selected>
+					<onclick>Skin.ToggleSetting(home_classic_menu)</onclick>
+				</control>
 				<control type="radiobutton" id="621">
 					<label>$LOCALIZE[31008]</label>
 					<include>DefaultSettingButton</include>
