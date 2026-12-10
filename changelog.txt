@@ -1,3 +1,12 @@
+[B]8.8.26[/B]
+• Show 25 items per Home row
+• Turn the Home menu into an icon bar, with a Classic main menu option
+• Switch the background pattern without a fade or a stall
+• Fade windows in within 300 ms and out within 200 ms
+• Shorten the dialog fades
+• Take the upstream texture fixes and drop unused images
+• Show refreshed Home rows from their first poster
+
 [B]8.8.25[/B]
 • Avoid polling temperatures when the CPU display is hidden
 • Hide the background pattern while fanart covers it
