@@ -1025,6 +1025,7 @@
 		<onfocus>Control.Move($PARAM[list_id],$INFO[Window(home).Property(listposition)])</onfocus>
 		<onback>SetFocus($PARAM[list_id],0,absolute)</onback>
 		<preloaditems>2</preloaditems>
+		<resetonrefresh>true</resetonrefresh>
 	</include>
 	<include name="BusyListSpinner">
 		<param name="posy">160</param>
