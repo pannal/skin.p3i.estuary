@@ -179,7 +179,7 @@
 						<height>40</height>
 						<aligny>bottom</aligny>
 						<align>left</align>
-						<label>$INFO[Player.Process(amlogic.dv.backend)]</label>
+						<label>$INFO[Player.Process(amlogic.dv.backend)]$VAR[DVSourceFormatVar, [COLOR dimgrey]- ,[/COLOR]]</label>
 						<font>font12</font>
 						<shadowcolor>black</shadowcolor>
 					</control>
@@ -1716,7 +1716,7 @@
 						<height>40</height>
 						<aligny>bottom</aligny>
 						<align>left</align>
-						<label>$INFO[Player.Process(amlogic.vs10.mode)]</label>
+						<label>$INFO[Player.Process(amlogic.vs10.mode)]$VAR[DVSourceFormatVar, [COLOR dimgrey]- ,[/COLOR]]</label>
 						<font>font12</font>
 						<shadowcolor>black</shadowcolor>
 					</control>

@@ -1171,6 +1171,9 @@
 	<variable name="DVModuleVar">
 		<value condition="String.IsEqual(Player.Process(amlogic.dv.backend),dovi5)">dovi5</value>
 	</variable>
+	<variable name="DVSourceFormatVar">
+		<value condition="String.IsEqual(Player.Process(amlogic.dv.source.format),1)">source</value>
+	</variable>
 	<variable name="ActiveBordersVar">
 		<value condition="String.IsEqual(Player.Process(video.borders.detected),1)">$INFO[Player.Process(video.borders.left.offset)] [COLOR dimgrey]L[/COLOR] $VAR[|] $INFO[Player.Process(video.borders.right.offset)] [COLOR dimgrey]R[/COLOR] $VAR[|] $INFO[Player.Process(video.borders.top.offset)] [COLOR dimgrey]T[/COLOR] $VAR[|] $INFO[Player.Process(video.borders.bottom.offset)] [COLOR dimgrey]B[/COLOR]</value>
 		<value>Unavailable</value>
