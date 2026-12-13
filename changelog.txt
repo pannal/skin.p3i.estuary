@@ -1,3 +1,7 @@
+[B]8.8.27[/B]
+• Keep the timeline hidden when playback resumes after a long pause
+• Show the timeline when entering a seek time or a channel number
+
 [B]8.8.26[/B]
 • Show 25 items per Home row
 • Turn the Home menu into an icon bar, with a Classic main menu option
