@@ -1,3 +1,6 @@
+[B]8.8.28[/B]
+• Show "source" while Dolby Vision source colour format is active
+
 [B]8.8.27[/B]
 • Keep the timeline hidden when playback resumes after a long pause
 • Show the timeline when entering a seek time or a channel number
