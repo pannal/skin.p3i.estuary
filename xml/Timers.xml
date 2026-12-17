@@ -20,7 +20,8 @@
     <timer>
         <name>codeclogos</name>
         <description>Shows the codec startup logos when fullscreen video starts. Publishes skin.codeclogosonscreen while a codec-logo is on screen</description>
-        <start>Window.IsActive(fullscreenvideo) + [!Skin.HasSetting(codeclogo.hide) | Skin.HasSetting(codeclogo.preview)] + !String.IsEqual(window(home).Property(codeclogoslatch),1)</start>
+        <!-- refreshchangedelay: set by Kodi (Amlogic) while the output is held black for a refresh rate change, so the logos wait for the picture -->
+        <start>Window.IsActive(fullscreenvideo) + [!Skin.HasSetting(codeclogo.hide) | Skin.HasSetting(codeclogo.preview)] + !String.IsEqual(window(home).Property(codeclogoslatch),1) + !String.IsEqual(window(home).Property(refreshchangedelay),1)</start>
         <stop>!Window.IsActive(fullscreenvideo) | [!Skin.HasSetting(codeclogo.preview) + [Integer.IsLess(Skin.Numeric(codeclogo.duration),1) + Integer.IsGreaterOrEqual(Skin.TimerElapsedSecs(codeclogos),7) | Integer.IsGreaterOrEqual(Skin.Numeric(codeclogo.duration),1) + Integer.IsGreaterOrEqual(Skin.TimerElapsedSecs(codeclogos),Skin.Numeric(codeclogo.duration))]]</stop>
         <onstart>SetProperty(codeclogoslatch,1,home)</onstart>
         <onstart>SetProperty(skin.codeclogosonscreen,1,home)</onstart>
